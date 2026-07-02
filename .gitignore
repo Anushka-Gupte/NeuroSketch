@@ -1,0 +1,14 @@
+# Ignore heavy data and model files
+quickdraw_data/
+neurosketch_model.pt
+training_curves.png
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Virtual environment
+venv/
+env/
