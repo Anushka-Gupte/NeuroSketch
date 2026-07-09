@@ -2,6 +2,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse
+from fastapi.responses import HTMLResponse
 from pydantic import BaseModel
 import torch
 import torch.nn as nn
@@ -131,6 +132,17 @@ def preprocess_image(base64_str: str) -> torch.Tensor:
 async def root():
     return {"message": "NeuroSketch API is running!", "categories":len(categories)}
 
+@app.get("/app", response_class=HTMLResponse)
+async def serve_frontend():
+    # Get the directory where server.py lives
+    base_dir = os.path.dirname(os.path.abspath(__file__))
+    html_path = os.path.join(base_dir, "index.html")
+    
+    if not os.path.exists(html_path):
+        return HTMLResponse(content=f"index.html not found at {html_path}", status_code=404)
+    
+    with open(html_path, "r", encoding="utf-8") as f:
+        return HTMLResponse(content=f.read())
 
 @app.get("/categories")
 async def get_categories():
