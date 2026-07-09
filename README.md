@@ -1,5 +1,5 @@
 
-# 🧠 NeuroSketch
+#  NeuroSketch
 
 ### Real-time sketch recognition powered by a pure Artificial Neural Network
 
@@ -9,11 +9,19 @@
 
 Draw anything on the canvas — a cat, a house, a guitar — and watch a neural network identify it in real time with live confidence scores and neuron activation visualization.
 
-[**Live Demo**](https://your-demo-link.hf.space) · [**Report a Bug**](https://github.com/yourusername/neurosketch/issues) · [**Request a Feature**](https://github.com/yourusername/neurosketch/issues)
+[**Live Demo**](https://anushkagupte06-neurosketch.hf.space/app) · [**Report a Bug**](https://github.com/yourusername/neurosketch/issues) · [**Request a Feature**](https://github.com/yourusername/neurosketch/issues)
 
 </div>
 
 ---
+
+## Demo
+
+
+
+https://github.com/user-attachments/assets/39578bd8-b0b7-4136-941d-fd931f25c001
+
+
 
 ## 📌 Table of Contents
 
